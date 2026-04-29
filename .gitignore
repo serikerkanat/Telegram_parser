@@ -7,3 +7,14 @@ python_version/sessions/
 runtime_logs/
 *.zip
 __pycache__/
+
+# Output directories with large result files
+python_version/output/
+python_version/output_*/
+python_version/verify_output*/
+python_version/output/
+python_version/output_gemini/
+result.json
+*.json
+!package.json
+!package-lock.json
