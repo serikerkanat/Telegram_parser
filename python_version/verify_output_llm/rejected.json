@@ -1,0 +1,113 @@
+[
+  {
+    "source_message_id": 88217,
+    "source_message_date": "2026-01-01T02:54:06",
+    "source_sender": "Аркаша",
+    "raw_text": "Мы нашли паспорт гражданина Казахстана в Хоргосе, Кто в Хоргосе паспорт потерял сегодня ? Напишите в личку, пересылайте по другим группам тоже чтоб владелец мог увидеть объявление",
+    "cleaned_text": "мы нашли паспорт гражданина казахстана в хоргосе, кто в хоргосе паспорт потерял сегодня ? напишите в личку, пересылайте по другим группам тоже чтоб владелец мог увидеть объявление",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Хоргос, Казахстан",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": null,
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": "2026-01-01",
+    "telegram_username": null,
+    "contact_name": "Аркаша",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.63,
+      "route_to": 0.63,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.0,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.8,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.63
+    },
+    "review_reasons": [
+      "Не найден телефон контакта.",
+      "Маршрут отправления и назначения совпадают.",
+      "Слишком мало сильных полей для надежного использования записи."
+    ],
+    "status": "rejected",
+    "debug_info": {
+      "overall_confidence": 0.49,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        },
+        {
+          "message": "Маршрут отправления и назначения совпадают.",
+          "severity": "warning",
+          "field": "route",
+          "code": "same_route_points"
+        },
+        {
+          "message": "Слишком мало сильных полей для надежного использования записи.",
+          "severity": "critical",
+          "field": null,
+          "code": "too_few_signals"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "хоргосе, кто в хоргосе",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Хоргос, Казахстан",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.75,
+            "metadata": {
+              "from_alias": "хоргосе",
+              "to_alias": "хоргосе",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "сегодня",
+            "normalized_value": "2026-01-01",
+            "method": "relative_date",
+            "score": 0.8,
+            "metadata": {}
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Аркаша",
+            "normalized_value": "Аркаша",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  }
+]

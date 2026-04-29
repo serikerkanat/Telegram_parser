@@ -1,0 +1,255 @@
+[
+  {
+    "source_message_id": 88230,
+    "source_message_date": "2026-01-01T12:01:49",
+    "source_sender": "QJT",
+    "raw_text": "🚨 🚨 🚨 🚨 🚨\nХоргос - Могилев растаможка - Москва выгрузка\n120 куб\n2 - 3 выгрузки\nХоз товар\n8900 $ срочно !!! 2 ед\nГос склад !!!! Срочно",
+    "cleaned_text": "🚨 🚨 🚨 🚨 🚨\nхоргос - могилев растаможка - москва выгрузка\n120 куб\n2 - 3 выгрузки\nхоз товар\n8900 $ срочно !!! 2 ед\nгос склад !!!! срочно",
+    "route_from": "Могилев, Беларусь",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "8900",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "120",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "Хоргос - Могилев растаможка - Москва выгрузка | 2 - 3 выгрузки | 8900 $ срочно !!! 2 ед | Гос склад !!!! Срочно",
+    "field_confidence": {
+      "route_from": 0.71,
+      "route_to": 0.71,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.0,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0,
+      "route": 0.71
+    },
+    "review_reasons": [
+      "Не найден телефон контакта.",
+      "Маршрут неоднозначен, есть несколько близких кандидатов."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7224999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        },
+        {
+          "message": "Маршрут неоднозначен, есть несколько близких кандидатов.",
+          "severity": "warning",
+          "field": "route",
+          "code": "ambiguous_route"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "8900 $",
+            "normalized_value": "8900",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "120 куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Могилев, Беларусь",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.9299999999999999,
+            "metadata": {
+              "from_alias": "могилев",
+              "to_alias": "москва",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": [
+                "Могилев, Беларусь"
+              ]
+            },
+            "method": "city_route_pair",
+            "score": 0.8799999999999999,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": [
+                "могилев"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Могилев, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "могилев",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      },
+      "llm_fallback": {
+        "used": true,
+        "model": "gemini-2.5-flash",
+        "error": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    }
+  },
+  {
+    "source_message_id": 88238,
+    "source_message_date": "2026-01-01T14:53:03",
+    "source_sender": "Данияр",
+    "raw_text": "Алашанкоу - Тольятти\n13,6 плошадка Ширина 3м Высота 3,35 м\n8 тонна\nСтраховка Спесуха\n$ 7400",
+    "cleaned_text": "алашанкоу - тольятти\n13,6 плошадка ширина 3м высота 3,35 м\n8 тонна\nстраховка спесуха\n$ 7400",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Тольятти, Россия",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "8",
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Данияр",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "8 тонна",
+            "normalized_value": "8",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 8.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанкоу - тольятти",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Тольятти, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанкоу",
+              "to_alias": "тольятти",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Данияр",
+            "normalized_value": "Данияр",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      },
+      "llm_fallback": {
+        "used": true,
+        "model": "gemini-2.5-flash",
+        "error": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      }
+    }
+  }
+]

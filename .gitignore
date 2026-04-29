@@ -1,0 +1,9 @@
+.env
+python_version/.env
+python_version/sessions/
+*.session
+*.session-journal
+.python/
+runtime_logs/
+*.zip
+__pycache__/

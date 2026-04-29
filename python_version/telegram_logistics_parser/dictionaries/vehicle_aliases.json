@@ -1,0 +1,12 @@
+[
+  { "canonical": "refrigerator", "aliases": ["реф", "рефка", "рефрижератор", "холод", "термо"], "emoji": ["❄", "🧊"] },
+  { "canonical": "tent", "aliases": ["тент", "евротент"], "emoji": ["🚚", "🚛"] },
+  { "canonical": "tandem", "aliases": ["тандем", "сцепка"], "emoji": ["🚛"] },
+  { "canonical": "platform", "aliases": ["площадка", "платформа"], "emoji": ["🚛"] },
+  { "canonical": "lowbed", "aliases": ["низкорам", "низкорамный", "низкорамник", "низкорамная"], "emoji": ["🚛"] },
+  { "canonical": "trawl", "aliases": ["трал", "тралл"], "emoji": ["🚛"] },
+  { "canonical": "container", "aliases": ["контейнер", "контейнеровоз"], "emoji": ["🚛"] },
+  { "canonical": "truck", "aliases": ["фура", "машина", "авто"], "emoji": ["🚚", "🚛"] },
+  { "canonical": "mega", "aliases": ["мега"], "emoji": ["🚛"] },
+  { "canonical": "box", "aliases": ["будка", "изотерм", "изотерма"], "emoji": ["🚚"] }
+]

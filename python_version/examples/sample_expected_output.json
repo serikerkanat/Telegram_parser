@@ -1,0 +1,30 @@
+[
+  {
+    "raw_text": "Астана Алматы реф 20т 87061615227",
+    "route_from": "Астана, Казахстан",
+    "route_to": "Алматы, Казахстан",
+    "phone": "87061615227",
+    "weight_tons": "20",
+    "vehicle_type": "refrigerator",
+    "status": "clean"
+  },
+  {
+    "raw_text": "Алашанькоу -> Джизак\n🚛 Нужен тент 92 куб\nВЕС: 21.5 тонны\nГРУЗ: Химия\n+77772261333",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Джизак, Узбекистан",
+    "phone": "77772261333",
+    "weight_tons": "21.5",
+    "volume_m3": "92",
+    "vehicle_type": "tent",
+    "status": "clean"
+  },
+  {
+    "raw_text": "Хоргос - Могилев растаможка - Москва выгрузка\n120 куб\n8900$ срочно",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Москва, Россия",
+    "price": "8900",
+    "currency": "USD",
+    "volume_m3": "120",
+    "status": "needs_review"
+  }
+]

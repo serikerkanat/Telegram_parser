@@ -1,0 +1,2734 @@
+[
+  {
+    "source_message_id": 88230,
+    "source_message_date": "2026-01-01T12:01:49",
+    "source_sender": "QJT",
+    "raw_text": "🚨 🚨 🚨 🚨 🚨\nХоргос - Могилев растаможка - Москва выгрузка\n120 куб\n2 - 3 выгрузки\nХоз товар\n8900 $ срочно !!! 2 ед\nГос склад !!!! Срочно",
+    "cleaned_text": "🚨 🚨 🚨 🚨 🚨\nхоргос - могилев растаможка - москва выгрузка\n120 куб\n2 - 3 выгрузки\nхоз товар\n8900 $ срочно !!! 2 ед\nгос склад !!!! срочно",
+    "route_from": "Могилев, Беларусь",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "8900",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "120",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "Хоргос - Могилев растаможка - Москва выгрузка | 2 - 3 выгрузки | 8900 $ срочно !!! 2 ед | Гос склад !!!! Срочно",
+    "field_confidence": {
+      "route_from": 0.71,
+      "route_to": 0.71,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.0,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0,
+      "route": 0.71
+    },
+    "review_reasons": [
+      "Не найден телефон контакта.",
+      "Маршрут неоднозначен, есть несколько близких кандидатов."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7224999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        },
+        {
+          "message": "Маршрут неоднозначен, есть несколько близких кандидатов.",
+          "severity": "warning",
+          "field": "route",
+          "code": "ambiguous_route"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "8900 $",
+            "normalized_value": "8900",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "120 куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Могилев, Беларусь",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.9299999999999999,
+            "metadata": {
+              "from_alias": "могилев",
+              "to_alias": "москва",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": [
+                "Могилев, Беларусь"
+              ]
+            },
+            "method": "city_route_pair",
+            "score": 0.8799999999999999,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": [
+                "могилев"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Могилев, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "могилев",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      }
+    }
+  },
+  {
+    "source_message_id": 88238,
+    "source_message_date": "2026-01-01T14:53:03",
+    "source_sender": "Данияр",
+    "raw_text": "Алашанкоу - Тольятти\n13,6 плошадка Ширина 3м Высота 3,35 м\n8 тонна\nСтраховка Спесуха\n$ 7400",
+    "cleaned_text": "алашанкоу - тольятти\n13,6 плошадка ширина 3м высота 3,35 м\n8 тонна\nстраховка спесуха\n$ 7400",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Тольятти, Россия",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "8",
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Данияр",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "8 тонна",
+            "normalized_value": "8",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 8.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанкоу - тольятти",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Тольятти, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанкоу",
+              "to_alias": "тольятти",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Данияр",
+            "normalized_value": "Данияр",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88239,
+    "source_message_date": "2026-01-01T15:02:13",
+    "source_sender": "Данияр",
+    "raw_text": "Алашанькоу - Караганда\n\n28 Тонна\n17/6осы\nСпесуха ышынде\n4400 $",
+    "cleaned_text": "алашанькоу - караганда\n\n28 тонна\n17/6осы\nспесуха ышынде\n4400 $",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Караганда, Казахстан",
+    "phone": null,
+    "price": "4400",
+    "currency": "USD",
+    "weight_tons": "28",
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Данияр",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8049999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "4400 $",
+            "normalized_value": "4400",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [
+          {
+            "raw_text": "28 Тонна",
+            "normalized_value": "28",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 28.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанькоу - караганда",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Караганда, Казахстан",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанькоу",
+              "to_alias": "караганда",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Данияр",
+            "normalized_value": "Данияр",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88242,
+    "source_message_date": "2026-01-01T15:21:50",
+    "source_sender": "Жайсан",
+    "raw_text": "Хоргос Москва выезд через Алашанькоу тент нужен. Груз 11т запчасти. Погрузка сегодня.",
+    "cleaned_text": "хоргос москва выезд через алашанькоу тент нужен. груз 11т запчасти. погрузка сегодня.",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Алашанькоу, Китай",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "11",
+    "volume_m3": null,
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": "2026-01-01",
+    "telegram_username": null,
+    "contact_name": "Жайсан",
+    "company_name": null,
+    "comment": "Хоргос Москва выезд через Алашанькоу тент нужен. Груз 11т запчасти. Погрузка сегодня.",
+    "field_confidence": {
+      "route_from": 0.84,
+      "route_to": 0.84,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.82,
+      "loading_type": 0.0,
+      "loading_date": 0.8,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.84
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7925,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "11т",
+            "normalized_value": "11",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 11.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "хоргос москва выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Алашанькоу, Китай",
+              "via": [
+                "Москва, Россия"
+              ]
+            },
+            "method": "multi_point_route",
+            "score": 0.84,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "алашанькоу",
+              "via": [
+                "москва"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "москва выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Москва, Россия",
+              "to": "Алашанькоу, Китай",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "москва",
+              "to_alias": "алашанькоу",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.82,
+            "metadata": {
+              "requested": true,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "сегодня",
+            "normalized_value": "2026-01-01",
+            "method": "relative_date",
+            "score": 0.8,
+            "metadata": {}
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Жайсан",
+            "normalized_value": "Жайсан",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88242,
+    "source_message_date": "2026-01-01T15:21:50",
+    "source_sender": "Жайсан",
+    "raw_text": "Хоргос Минск выезд через Алашанькоу тент нужен. Груз 11т запчасти.\nПогрузка сегодня.",
+    "cleaned_text": "хоргос минск выезд через алашанькоу тент нужен. груз 11т запчасти.\nпогрузка сегодня.",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Алашанькоу, Китай",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "11",
+    "volume_m3": null,
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": "2026-01-01",
+    "telegram_username": null,
+    "contact_name": "Жайсан",
+    "company_name": null,
+    "comment": "Хоргос Минск выезд через Алашанькоу тент нужен. Груз 11т запчасти. | Погрузка сегодня.",
+    "field_confidence": {
+      "route_from": 0.84,
+      "route_to": 0.84,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.82,
+      "loading_type": 0.0,
+      "loading_date": 0.8,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.84
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7925,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "11т",
+            "normalized_value": "11",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 11.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "хоргос минск выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Алашанькоу, Китай",
+              "via": [
+                "Минск, Беларусь"
+              ]
+            },
+            "method": "multi_point_route",
+            "score": 0.84,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "алашанькоу",
+              "via": [
+                "минск"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос минск",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Минск, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "минск",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "минск выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Минск, Беларусь",
+              "to": "Алашанькоу, Китай",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "минск",
+              "to_alias": "алашанькоу",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.82,
+            "metadata": {
+              "requested": true,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "сегодня",
+            "normalized_value": "2026-01-01",
+            "method": "relative_date",
+            "score": 0.8,
+            "metadata": {}
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Жайсан",
+            "normalized_value": "Жайсан",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88242,
+    "source_message_date": "2026-01-01T15:21:50",
+    "source_sender": "Жайсан",
+    "raw_text": "Алашанькоу Воронеж\n17м площадка. 22т\nД — 16,6м\nШ — 2,75м\nВ — 4,3м.\n\n17м площадка 15т\nД — 16,3м\nШ — 3,65м\nВ — 3,3м\n\n13,6м площадка 8,5т\nД — 11м\nШ — 2,45м\nВ — 3,1м\nПогрузка сегодня.",
+    "cleaned_text": "алашанькоу воронеж\n17м площадка. 22т\nд — 16,6м\nш — 2,75м\nв — 4,3м.\n\n17м площадка 15т\nд — 16,3м\nш — 3,65м\nв — 3,3м\n\n13,6м площадка 8,5т\nд — 11м\nш — 2,45м\nв — 3,1м\nпогрузка сегодня.",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Воронеж, Россия",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "22",
+    "volume_m3": null,
+    "vehicle_type": "platform",
+    "loading_type": null,
+    "loading_date": "2026-01-01",
+    "telegram_username": null,
+    "contact_name": "Жайсан",
+    "company_name": null,
+    "comment": "Погрузка сегодня.",
+    "field_confidence": {
+      "route_from": 0.73,
+      "route_to": 0.73,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.7100000000000001,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.74,
+      "loading_type": 0.0,
+      "loading_date": 0.8,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.73
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.6975,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "22т",
+            "normalized_value": "22",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 22.0
+            }
+          },
+          {
+            "raw_text": "15т",
+            "normalized_value": "15",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 15.0
+            }
+          },
+          {
+            "raw_text": "8,5т",
+            "normalized_value": "8.5",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 8.5
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанькоу воронеж",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Воронеж, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "алашанькоу",
+              "to_alias": "воронеж",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "площадка",
+            "normalized_value": "platform",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "сегодня",
+            "normalized_value": "2026-01-01",
+            "method": "relative_date",
+            "score": 0.8,
+            "metadata": {}
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Жайсан",
+            "normalized_value": "Жайсан",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88251,
+    "source_message_date": "2026-01-01T20:06:40",
+    "source_sender": "Жайсан",
+    "raw_text": "Хоргос Минск выезд через Алашанькоу тент нужен. Груз 11т запчасти.\nГруз готов к погрузке.",
+    "cleaned_text": "хоргос минск выезд через алашанькоу тент нужен. груз 11т запчасти.\nгруз готов к погрузке.",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Алашанькоу, Китай",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "11",
+    "volume_m3": null,
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Жайсан",
+    "company_name": null,
+    "comment": "Хоргос Минск выезд через Алашанькоу тент нужен. Груз 11т запчасти. | Груз готов к погрузке.",
+    "field_confidence": {
+      "route_from": 0.84,
+      "route_to": 0.84,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.82,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.84
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7925,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "11т",
+            "normalized_value": "11",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 11.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "хоргос минск выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Алашанькоу, Китай",
+              "via": [
+                "Минск, Беларусь"
+              ]
+            },
+            "method": "multi_point_route",
+            "score": 0.84,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "алашанькоу",
+              "via": [
+                "минск"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос минск",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Минск, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "минск",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "минск выезд через алашанькоу",
+            "normalized_value": {
+              "from": "Минск, Беларусь",
+              "to": "Алашанькоу, Китай",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "минск",
+              "to_alias": "алашанькоу",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.82,
+            "metadata": {
+              "requested": true,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Жайсан",
+            "normalized_value": "Жайсан",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88251,
+    "source_message_date": "2026-01-01T20:06:40",
+    "source_sender": "Жайсан",
+    "raw_text": "Алашанькоу Воронеж\n17м площадка. 22т\nД — 16,6м\nШ — 2,75м\nВ — 4,3м.\n\n17м площадка 15т\nД — 16,3м\nШ — 3,65м\nВ — 3,3м\n\n13,6м площадка 8,5т\nД — 11м\nШ — 2,45м\nВ — 3,1м\nГруз готов к погрузке.",
+    "cleaned_text": "алашанькоу воронеж\n17м площадка. 22т\nд — 16,6м\nш — 2,75м\nв — 4,3м.\n\n17м площадка 15т\nд — 16,3м\nш — 3,65м\nв — 3,3м\n\n13,6м площадка 8,5т\nд — 11м\nш — 2,45м\nв — 3,1м\nгруз готов к погрузке.",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Воронеж, Россия",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "22",
+    "volume_m3": null,
+    "vehicle_type": "platform",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Жайсан",
+    "company_name": null,
+    "comment": "Груз готов к погрузке.",
+    "field_confidence": {
+      "route_from": 0.73,
+      "route_to": 0.73,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.7100000000000001,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.74,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.73
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.6975,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "22т",
+            "normalized_value": "22",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 22.0
+            }
+          },
+          {
+            "raw_text": "15т",
+            "normalized_value": "15",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 15.0
+            }
+          },
+          {
+            "raw_text": "8,5т",
+            "normalized_value": "8.5",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 8.5
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанькоу воронеж",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Воронеж, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "алашанькоу",
+              "to_alias": "воронеж",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "площадка",
+            "normalized_value": "platform",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Жайсан",
+            "normalized_value": "Жайсан",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88253,
+    "source_message_date": "2026-01-01T21:02:00",
+    "source_sender": "..",
+    "raw_text": "Ассаломуалекум яхшимисизлар\nТУРКИСТОН ТАШКЕНТ ЮК\n\nБИТАВОЙ ТЕХНИКА СМР БИЛАН\n\n10 ТОННА БОЛАДИ\n5 - ЯНВАР ДУШАНБА КУНИГА\n1ТА МОШИНА КЕРАК ТЕНТ - РЕФ - ПАРАВОЗ БОЛАВЕРАДИ\nОПЛАТА НАХТ",
+    "cleaned_text": "ассаломуалекум яхшимисизлар\nтуркистон ташкент юк\n\nбитавой техника смр билан\n\n10 тонна болади\n5 - январ душанба кунига\n1та мошина керак тент - реф - паравоз болаверади\nоплата нахт",
+    "route_from": null,
+    "route_to": null,
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "10",
+    "volume_m3": null,
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "БИТАВОЙ ТЕХНИКА СМР БИЛАН",
+    "field_confidence": {
+      "route_from": 0.0,
+      "route_to": 0.0,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.66,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0
+    },
+    "review_reasons": [
+      "Не удалось уверенно определить обе точки маршрута.",
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.665,
+      "reasons": [
+        {
+          "message": "Не удалось уверенно определить обе точки маршрута.",
+          "severity": "warning",
+          "field": "route",
+          "code": "missing_route"
+        },
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "10 ТОННА",
+            "normalized_value": "10",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 10.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [],
+        "vehicle_type": [
+          {
+            "raw_text": "реф",
+            "normalized_value": "refrigerator",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          },
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      }
+    }
+  },
+  {
+    "source_message_id": 88259,
+    "source_message_date": "2026-01-02T12:01:36",
+    "source_sender": "Данияр",
+    "raw_text": "Алашанкоу - Тольятти\n13,6 плошадка Ширина 3м Высота 3,35 м\n8 тонна\nСтраховка Спецуха",
+    "cleaned_text": "алашанкоу - тольятти\n13,6 плошадка ширина 3м высота 3,35 м\n8 тонна\nстраховка спецуха",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Тольятти, Россия",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": "8",
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Данияр",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "8 тонна",
+            "normalized_value": "8",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 8.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанкоу - тольятти",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Тольятти, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанкоу",
+              "to_alias": "тольятти",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Данияр",
+            "normalized_value": "Данияр",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88259,
+    "source_message_date": "2026-01-02T12:01:36",
+    "source_sender": "Данияр",
+    "raw_text": "$ 7400 Алашанькоу - Караганда\n28 Тонна\n17/6осы\nСпесуха ышынде\n4400 $",
+    "cleaned_text": "$ 7400 алашанькоу - караганда\n28 тонна\n17/6осы\nспесуха ышынде\n4400 $",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Караганда, Казахстан",
+    "phone": null,
+    "price": "4400",
+    "currency": "USD",
+    "weight_tons": "28",
+    "volume_m3": null,
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Данияр",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8049999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "4400 $",
+            "normalized_value": "4400",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [
+          {
+            "raw_text": "28 Тонна",
+            "normalized_value": "28",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 28.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "алашанькоу - караганда",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Караганда, Казахстан",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанькоу",
+              "to_alias": "караганда",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Данияр",
+            "normalized_value": "Данияр",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88266,
+    "source_message_date": "2026-01-02T14:22:15",
+    "source_sender": "АЛИЯ",
+    "raw_text": "Хоргос - Минск - Москва\n96 - 105куб 6500 $\n120куб 8500 $\n130куб 9000 $\n\nАлия\n📞 +77475153847",
+    "cleaned_text": "хоргос - минск - москва\n96 - 105куб 6500 $\n120куб 8500 $\n130куб 9000 $\n\nалия\n📞 +77475153847",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Минск, Беларусь",
+    "phone": "77475153847",
+    "price": "6500",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "105",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "АЛИЯ",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.63,
+      "route_to": 0.63,
+      "phone": 0.98,
+      "price": 0.77,
+      "currency": 0.77,
+      "weight_tons": 0.0,
+      "volume_m3": 0.78,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.63
+    },
+    "review_reasons": [
+      "Маршрут неоднозначен, есть несколько близких кандидатов."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.728,
+      "reasons": [
+        {
+          "message": "Маршрут неоднозначен, есть несколько близких кандидатов.",
+          "severity": "warning",
+          "field": "route",
+          "code": "ambiguous_route"
+        }
+      ],
+      "candidates": {
+        "phone": [
+          {
+            "raw_text": "+77475153847",
+            "normalized_value": "77475153847",
+            "method": "telegram_entity",
+            "score": 0.98,
+            "metadata": {
+              "source": "telegram_entity"
+            }
+          }
+        ],
+        "price": [
+          {
+            "raw_text": "6500 $",
+            "normalized_value": "6500",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "8500 $",
+            "normalized_value": "8500",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "9000 $",
+            "normalized_value": "9000",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "105куб",
+            "normalized_value": "105",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "105",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "120куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "130куб",
+            "normalized_value": "130",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "130",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "хоргос - минск",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Минск, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "минск",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "хоргос - минск - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": [
+                "Минск, Беларусь"
+              ]
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": [
+                "минск"
+              ]
+            }
+          },
+          {
+            "raw_text": "минск - москва",
+            "normalized_value": {
+              "from": "Минск, Беларусь",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "минск",
+              "to_alias": "москва",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "АЛИЯ",
+            "normalized_value": "АЛИЯ",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88272,
+    "source_message_date": "2026-01-02T16:34:10",
+    "source_sender": "Yerkezhan Zabikhan",
+    "raw_text": "Алашанкоу - Минск на 06.01 тент 92 - 96 куб интернет товары 20 тн\nОплата $ 7000",
+    "cleaned_text": "алашанкоу - минск на 06.01 тент 92 - 96 куб интернет товары 20 тн\nоплата $ 7000",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Минск, Беларусь",
+    "phone": null,
+    "price": null,
+    "currency": null,
+    "weight_tons": null,
+    "volume_m3": "96",
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": "2026-01-06",
+    "telegram_username": null,
+    "contact_name": "Yerkezhan Zabikhan",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.0,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.74,
+      "loading_type": 0.0,
+      "loading_date": 0.86,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7949999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "96 куб",
+            "normalized_value": "96",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "96",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "алашанкоу - минск",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Минск, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "алашанкоу",
+              "to_alias": "минск",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "06.01",
+            "normalized_value": "2026-01-06",
+            "method": "regex_date",
+            "score": 0.86,
+            "metadata": {
+              "has_date_context": true
+            }
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Yerkezhan Zabikhan",
+            "normalized_value": "Yerkezhan Zabikhan",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88274,
+    "source_message_date": "2026-01-02T16:41:00",
+    "source_sender": "QJT",
+    "raw_text": "🚨 🚨 🚨 🚨 🚨\nХоргос - Могилев растаможка - Москва выгрузка\n120 куб\n2 - 3 выгрузки\nХоз товар\n8900 $ срочно !!! 2 ед",
+    "cleaned_text": "🚨 🚨 🚨 🚨 🚨\nхоргос - могилев растаможка - москва выгрузка\n120 куб\n2 - 3 выгрузки\nхоз товар\n8900 $ срочно !!! 2 ед",
+    "route_from": "Могилев, Беларусь",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "8900",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "120",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "Хоргос - Могилев растаможка - Москва выгрузка | 2 - 3 выгрузки | 8900 $ срочно !!! 2 ед",
+    "field_confidence": {
+      "route_from": 0.71,
+      "route_to": 0.71,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.0,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0,
+      "route": 0.71
+    },
+    "review_reasons": [
+      "Не найден телефон контакта.",
+      "Маршрут неоднозначен, есть несколько близких кандидатов."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7224999999999999,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        },
+        {
+          "message": "Маршрут неоднозначен, есть несколько близких кандидатов.",
+          "severity": "warning",
+          "field": "route",
+          "code": "ambiguous_route"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "8900 $",
+            "normalized_value": "8900",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "120 куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Могилев, Беларусь",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.9299999999999999,
+            "metadata": {
+              "from_alias": "могилев",
+              "to_alias": "москва",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев растаможка - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": [
+                "Могилев, Беларусь"
+              ]
+            },
+            "method": "city_route_pair",
+            "score": 0.8799999999999999,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": [
+                "могилев"
+              ]
+            }
+          },
+          {
+            "raw_text": "хоргос - могилев",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Могилев, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "могилев",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      }
+    }
+  },
+  {
+    "source_message_id": 88277,
+    "source_message_date": "2026-01-02T17:30:26",
+    "source_sender": "Ж",
+    "raw_text": "Алашанькоу Москва\n105 куб\n17 тонна\nФрахт 5500 $\nОплата наличными\n4.01 погрузка",
+    "cleaned_text": "алашанькоу москва\n105 куб\n17 тонна\nфрахт 5500 $\nоплата наличными\n4.01 погрузка",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "5500",
+    "currency": "USD",
+    "weight_tons": "17",
+    "volume_m3": "105",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": "2026-01-04",
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "4.01 погрузка",
+    "field_confidence": {
+      "route_from": 0.73,
+      "route_to": 0.73,
+      "phone": 0.0,
+      "price": 0.92,
+      "currency": 0.92,
+      "weight_tons": 0.79,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.86,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0,
+      "route": 0.73
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.776,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "Фрахт 5500 $",
+            "normalized_value": "5500",
+            "method": "context_price",
+            "score": 0.92,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [
+          {
+            "raw_text": "17 тонна",
+            "normalized_value": "17",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 17.0
+            }
+          }
+        ],
+        "volume_m3": [
+          {
+            "raw_text": "105 куб",
+            "normalized_value": "105",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "105",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "алашанькоу москва",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "алашанькоу",
+              "to_alias": "москва",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [
+          {
+            "raw_text": "4.01",
+            "normalized_value": "2026-01-04",
+            "method": "regex_date",
+            "score": 0.86,
+            "metadata": {
+              "has_date_context": true
+            }
+          }
+        ],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      }
+    }
+  },
+  {
+    "source_message_id": 88281,
+    "source_message_date": "2026-01-02T19:03:13",
+    "source_sender": "kz",
+    "raw_text": "Туркестан - > Китай\n\nНужны Тандемы, Полутяги, Рефы 🚛 🚛 🚛\n\nГруз: Вата\nВес: 22 тонны\n\n+77071555577",
+    "cleaned_text": "туркестан - > китай\n\nнужны тандемы, полутяги, рефы 🚛 🚛 🚛\n\nгруз: вата\nвес: 22 тонны\n\n+77071555577",
+    "route_from": null,
+    "route_to": null,
+    "phone": "77071555577",
+    "price": null,
+    "currency": null,
+    "weight_tons": "22",
+    "volume_m3": null,
+    "vehicle_type": "truck",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": null,
+    "company_name": null,
+    "comment": "Груз: Вата",
+    "field_confidence": {
+      "route_from": 0.0,
+      "route_to": 0.0,
+      "phone": 0.98,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.9,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.72,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.0,
+      "company_name": 0.0
+    },
+    "review_reasons": [
+      "Не удалось уверенно определить обе точки маршрута."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8366666666666667,
+      "reasons": [
+        {
+          "message": "Не удалось уверенно определить обе точки маршрута.",
+          "severity": "warning",
+          "field": "route",
+          "code": "missing_route"
+        }
+      ],
+      "candidates": {
+        "phone": [
+          {
+            "raw_text": "+77071555577",
+            "normalized_value": "77071555577",
+            "method": "telegram_entity",
+            "score": 0.98,
+            "metadata": {
+              "source": "telegram_entity"
+            }
+          }
+        ],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "Вес: 22 тонны",
+            "normalized_value": "22",
+            "method": "regex_weight",
+            "score": 0.9,
+            "metadata": {
+              "numeric_value": 22.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [],
+        "vehicle_type": [
+          {
+            "raw_text": "🚛 🚛 🚛",
+            "normalized_value": "truck",
+            "method": "semantic_emoji",
+            "score": 0.72,
+            "metadata": {
+              "requested": true,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": []
+      }
+    }
+  },
+  {
+    "source_message_id": 88282,
+    "source_message_date": "2026-01-02T19:52:24",
+    "source_sender": "Мансур Мансур",
+    "raw_text": "Срочно нужно 4 реф\nСанкт - Петербурга\nДушанбе\nГруз готов 3т\n+992902060505",
+    "cleaned_text": "срочно нужно 4 реф\nсанкт - петербурга\nдушанбе\nгруз готов 3т\n+992902060505",
+    "route_from": null,
+    "route_to": null,
+    "phone": "992902060505",
+    "price": null,
+    "currency": null,
+    "weight_tons": "3",
+    "volume_m3": null,
+    "vehicle_type": "refrigerator",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Мансур Мансур",
+    "company_name": null,
+    "comment": "Срочно нужно 4 реф | Груз готов 3т",
+    "field_confidence": {
+      "route_from": 0.0,
+      "route_to": 0.0,
+      "phone": 0.98,
+      "price": 0.0,
+      "currency": 0.0,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.74,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0
+    },
+    "review_reasons": [
+      "Не удалось уверенно определить обе точки маршрута."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.8066666666666665,
+      "reasons": [
+        {
+          "message": "Не удалось уверенно определить обе точки маршрута.",
+          "severity": "warning",
+          "field": "route",
+          "code": "missing_route"
+        }
+      ],
+      "candidates": {
+        "phone": [
+          {
+            "raw_text": "+992902060505",
+            "normalized_value": "992902060505",
+            "method": "telegram_entity",
+            "score": 0.98,
+            "metadata": {
+              "source": "telegram_entity"
+            }
+          }
+        ],
+        "price": [],
+        "weight_tons": [
+          {
+            "raw_text": "3т",
+            "normalized_value": "3",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 3.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [],
+        "vehicle_type": [
+          {
+            "raw_text": "реф",
+            "normalized_value": "refrigerator",
+            "method": "dictionary_alias",
+            "score": 0.74,
+            "metadata": {
+              "requested": false,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Мансур Мансур",
+            "normalized_value": "Мансур Мансур",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88284,
+    "source_message_date": "2026-01-02T20:18:09",
+    "source_sender": "Yusufjon",
+    "raw_text": "Алашонкоу Москва 120куб 3шт 7000 $ груз готов",
+    "cleaned_text": "алашонкоу москва 120куб 3шт 7000 $ груз готов",
+    "route_from": "Алашанькоу, Китай",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "7000",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "120",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Yusufjon",
+    "company_name": null,
+    "comment": "Алашонкоу Москва 120куб 3шт 7000 $ груз готов",
+    "field_confidence": {
+      "route_from": 0.73,
+      "route_to": 0.73,
+      "phone": 0.0,
+      "price": 0.85,
+      "currency": 0.85,
+      "weight_tons": 0.0,
+      "volume_m3": 0.86,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.73
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7625,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "7000 $",
+            "normalized_value": "7000",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "120куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "алашонкоу москва",
+            "normalized_value": {
+              "from": "Алашанькоу, Китай",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "алашонкоу",
+              "to_alias": "москва",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Yusufjon",
+            "normalized_value": "Yusufjon",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88284,
+    "source_message_date": "2026-01-02T20:18:09",
+    "source_sender": "Yusufjon",
+    "raw_text": "Хоргос - Москва\n96 - 105куб 6000 $\n120куб 7500 $\n130куб 8000 $\nМожно без Дозвол",
+    "cleaned_text": "хоргос - москва\n96 - 105куб 6000 $\n120куб 7500 $\n130куб 8000 $\nможно без дозвол",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Москва, Россия",
+    "phone": null,
+    "price": "6000",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "105",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Yusufjon",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.85,
+      "route_to": 0.85,
+      "phone": 0.0,
+      "price": 0.77,
+      "currency": 0.77,
+      "weight_tons": 0.0,
+      "volume_m3": 0.78,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.85
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.7825,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "6000 $",
+            "normalized_value": "6000",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "7500 $",
+            "normalized_value": "7500",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "8000 $",
+            "normalized_value": "8000",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "105куб",
+            "normalized_value": "105",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "105",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "120куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "130куб",
+            "normalized_value": "130",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "130",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "хоргос - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Yusufjon",
+            "normalized_value": "Yusufjon",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88284,
+    "source_message_date": "2026-01-02T20:18:09",
+    "source_sender": "Yusufjon",
+    "raw_text": "Хоргос - Минск - Москва\n96 - 105куб 6500 $\n120куб 8500 $\n130куб 9000 $",
+    "cleaned_text": "хоргос - минск - москва\n96 - 105куб 6500 $\n120куб 8500 $\n130куб 9000 $",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Минск, Беларусь",
+    "phone": null,
+    "price": "6500",
+    "currency": "USD",
+    "weight_tons": null,
+    "volume_m3": "105",
+    "vehicle_type": null,
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Yusufjon",
+    "company_name": null,
+    "comment": null,
+    "field_confidence": {
+      "route_from": 0.63,
+      "route_to": 0.63,
+      "phone": 0.0,
+      "price": 0.77,
+      "currency": 0.77,
+      "weight_tons": 0.0,
+      "volume_m3": 0.78,
+      "vehicle_type": 0.0,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.63
+    },
+    "review_reasons": [
+      "Не найден телефон контакта.",
+      "Маршрут неоднозначен, есть несколько близких кандидатов."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.6425000000000001,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        },
+        {
+          "message": "Маршрут неоднозначен, есть несколько близких кандидатов.",
+          "severity": "warning",
+          "field": "route",
+          "code": "ambiguous_route"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "6500 $",
+            "normalized_value": "6500",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "8500 $",
+            "normalized_value": "8500",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          },
+          {
+            "raw_text": "9000 $",
+            "normalized_value": "9000",
+            "method": "currency_price",
+            "score": 0.85,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [],
+        "volume_m3": [
+          {
+            "raw_text": "105куб",
+            "normalized_value": "105",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "105",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "120куб",
+            "normalized_value": "120",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "120",
+              "upper_bound": null
+            }
+          },
+          {
+            "raw_text": "130куб",
+            "normalized_value": "130",
+            "method": "regex_volume",
+            "score": 0.86,
+            "metadata": {
+              "lower_bound": "130",
+              "upper_bound": null
+            }
+          }
+        ],
+        "route": [
+          {
+            "raw_text": "хоргос - минск",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Минск, Беларусь",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "минск",
+              "via": []
+            }
+          },
+          {
+            "raw_text": "хоргос - минск - москва",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Москва, Россия",
+              "via": [
+                "Минск, Беларусь"
+              ]
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "москва",
+              "via": [
+                "минск"
+              ]
+            }
+          },
+          {
+            "raw_text": "минск - москва",
+            "normalized_value": {
+              "from": "Минск, Беларусь",
+              "to": "Москва, Россия",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.85,
+            "metadata": {
+              "from_alias": "минск",
+              "to_alias": "москва",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Yusufjon",
+            "normalized_value": "Yusufjon",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  },
+  {
+    "source_message_id": 88284,
+    "source_message_date": "2026-01-02T20:18:09",
+    "source_sender": "Yusufjon",
+    "raw_text": "Хоргос Алматы\nНужен тент стандарт\nФрахт 1700 $\nГруз до 20тонн\nВыход Калжат",
+    "cleaned_text": "хоргос алматы\nнужен тент стандарт\nфрахт 1700 $\nгруз до 20тонн\nвыход калжат",
+    "route_from": "Хоргос, Казахстан",
+    "route_to": "Алматы, Казахстан",
+    "phone": null,
+    "price": "1700",
+    "currency": "USD",
+    "weight_tons": "20",
+    "volume_m3": null,
+    "vehicle_type": "tent",
+    "loading_type": null,
+    "loading_date": null,
+    "telegram_username": null,
+    "contact_name": "Yusufjon",
+    "company_name": null,
+    "comment": "Груз до 20тонн",
+    "field_confidence": {
+      "route_from": 0.73,
+      "route_to": 0.73,
+      "phone": 0.0,
+      "price": 0.92,
+      "currency": 0.92,
+      "weight_tons": 0.79,
+      "volume_m3": 0.0,
+      "vehicle_type": 0.82,
+      "loading_type": 0.0,
+      "loading_date": 0.0,
+      "telegram_username": 0.0,
+      "contact_name": 0.76,
+      "company_name": 0.0,
+      "route": 0.73
+    },
+    "review_reasons": [
+      "Не найден телефон контакта."
+    ],
+    "status": "needs_review",
+    "debug_info": {
+      "overall_confidence": 0.768,
+      "reasons": [
+        {
+          "message": "Не найден телефон контакта.",
+          "severity": "warning",
+          "field": "phone",
+          "code": "missing_phone"
+        }
+      ],
+      "candidates": {
+        "phone": [],
+        "price": [
+          {
+            "raw_text": "Фрахт 1700 $",
+            "normalized_value": "1700",
+            "method": "context_price",
+            "score": 0.92,
+            "metadata": {
+              "currency": "USD",
+              "raw_currency": "$"
+            }
+          }
+        ],
+        "weight_tons": [
+          {
+            "raw_text": "20тонн",
+            "normalized_value": "20",
+            "method": "regex_weight",
+            "score": 0.79,
+            "metadata": {
+              "numeric_value": 20.0
+            }
+          }
+        ],
+        "volume_m3": [],
+        "route": [
+          {
+            "raw_text": "хоргос алматы",
+            "normalized_value": {
+              "from": "Хоргос, Казахстан",
+              "to": "Алматы, Казахстан",
+              "via": []
+            },
+            "method": "city_route_pair",
+            "score": 0.73,
+            "metadata": {
+              "from_alias": "хоргос",
+              "to_alias": "алматы",
+              "via": []
+            }
+          }
+        ],
+        "vehicle_type": [
+          {
+            "raw_text": "тент",
+            "normalized_value": "tent",
+            "method": "dictionary_alias",
+            "score": 0.82,
+            "metadata": {
+              "requested": true,
+              "is_cold_mode": false
+            }
+          }
+        ],
+        "loading_type": [],
+        "loading_date": [],
+        "telegram_username": [],
+        "company_name": [],
+        "contact_name": [
+          {
+            "raw_text": "Yusufjon",
+            "normalized_value": "Yusufjon",
+            "method": "sender_metadata",
+            "score": 0.76,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  }
+]
